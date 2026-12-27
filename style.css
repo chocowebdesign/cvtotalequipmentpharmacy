@@ -1640,10 +1640,54 @@ footer[id] {
     animation-duration: 0.01ms !important;
   }
 }
+/* ---------- Back to Top Button (Pure CSS3) ---------- */
+.to-top {
+  position: fixed;
+  right: 20px;
+  bottom: 84px;
+  z-index: 94;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background-color: var(--navy-900);
+  color: var(--white);
+  border: 2px solid rgba(255, 255, 255, 0.85);
+  box-shadow: 0 8px 20px rgba(11, 37, 69, 0.24);
+  transition: transform var(--transition), background-color var(--transition), border-color var(--transition);
+}
 
+.to-top .icon {
+  width: 20px;
+  height: 20px;
+}
+
+.to-top:hover {
+  background-color: var(--teal-700);
+  border-color: var(--white);
+  transform: translateY(-2px);
+}
+
+@media (max-width: 640px) {
+  .to-top {
+    right: 19px;
+    bottom: 80px;
+    width: 48px;
+    height: 48px;
+  }
+}
+
+@media print {
+  .to-top {
+    display: none !important;
+  }
+}
 @media print {
   .site-header,
   .wa-float,
+  .to-top, 
   .catalog-toolbar,
   .hero-actions,
   .btn-card-wa {

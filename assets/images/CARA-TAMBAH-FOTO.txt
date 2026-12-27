@@ -1,0 +1,22 @@
+PANDUAN MENGGANTI ILUSTRASI DENGAN FOTO PRODUK ASLI INSTAGRAM
+==============================================================
+
+1. Unduh foto produk asli milik CV Total Equipment Pharmacy dari:
+   https://www.instagram.com/equipmentpharmacy/
+2. Kompres foto ke format JPG/WebP (disarankan rasio 16:10, ukuran 600x375 px, < 100 KB per foto) agar loading tetap cepat.
+3. Simpan ke folder ini (assets/images/) dengan nama sesuai ID kategori:
+   - kat-01.jpg : Alat Laboratorium Resep
+   - kat-02.jpg : Bahan Obat Laboratorium Resep & Farmasi
+   - kat-03.jpg : Alat Laboratorium Teknologi Farmasi
+   - kat-04.jpg : Alat Laboratorium Kimia Analisis
+   - kat-05.jpg : Bahan dan Reagen Kimia
+   - kat-06.jpg : Alat & Bahan Laboratorium Farmakologi
+   - kat-07.jpg : Alat Laboratorium Farmakognosi
+   - kat-08.jpg : Simplisia & Jamu
+   - kat-09.jpg : Buku Literatur Farmasi
+   - kat-10.jpg : Alat Uji Laboratorium Farmaseutika
+   - kat-11.jpg : Perlengkapan Apotek
+4. Buka index.html, lalu pada masing-masing kartu kategori ganti blok:
+   <div class="card-illustration">...</div>
+   dengan tag <img> yang sudah disiapkan di komentar tepat di bawahnya.
+   Gaya CSS (.card-media img) sudah siap otomatis.
